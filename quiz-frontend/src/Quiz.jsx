@@ -15,7 +15,7 @@ function Quiz() {
   }, []);
 
   useEffect(() => {
-    axios.get("http://localhost:8080/question/random/5")
+    axios.get("https://quiz-backend-jxc4.onrender.com/question/random/5")
       .then((res) =>{
         console.log(res.data);
         setQuestions(res.data);
