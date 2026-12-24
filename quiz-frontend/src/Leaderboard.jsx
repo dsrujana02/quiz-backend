@@ -32,7 +32,7 @@ function Leaderboard() {
 
   useEffect(() => {
     axios
-      .get("http://localhost:8080/leaderboard/top")
+      .get("https://quiz-backend-jxc4.onrender.com/leaderboard/top")
       .then((res) => setData(res.data))
       .catch((err) => console.log(err));
   }, []);
