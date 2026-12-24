@@ -11,7 +11,7 @@ function Result() {
     console.log("username before sending:", username);
     try {
       await
-      axios.post("http://localhost:8080/leaderboard/save", {
+      axios.post("https://quiz-backend-jxc4.onrender.com/leaderboard/save", {
         username: username,
         score: score,
         total: total
